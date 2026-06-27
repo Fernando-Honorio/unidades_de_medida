@@ -1,0 +1,22 @@
+/* Unidades de Medida */
+
+/*O elemento mais alto, no caso o de classe avo, esta com medidas fixas em pixels*/
+.avo {
+    width: 500px;
+    height: 500px;
+    background: green;
+}
+
+/*O elemento pai, com medidas relativas, ou seja, esta recebendo 50% do tamanho do elemento pai, no caso dele, o avo*/
+.pai {
+    width: 50%;
+    height: 50%;
+    background: blue;
+}
+
+/*O elemento filho, com medidas relativas, ou seja, esta recebendo 50% do tamanho do elemento pai, no caso dele, o pai*/
+.filho {
+    width: 50%;
+    height: 50%;
+    background: red;
+}
